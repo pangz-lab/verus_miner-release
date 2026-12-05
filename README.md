@@ -10,6 +10,14 @@
 
 ## Release Notes
 
+### v6.2.0
+#### 2026/12/05
+- ✔️ Added support for VerusHash v2.3
+- ✔️ 1 new CPU-specific optimized miner build support 
+    - `oryon1`
+- ✔️ Fix for frozen miner after some time for some devices
+    - (best to use this version instead of v6.1 to totally avoid this issue)
+
 ### v6.1.0
 #### 2026/12/05
 - ✔️ Added support for VerusHash v2.3
