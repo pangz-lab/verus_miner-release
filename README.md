@@ -17,6 +17,7 @@
     - `oryon1`
 - ✔️ Fix for frozen miner after some time for some devices
     - (best to use this version instead of v6.1 to totally avoid this issue)
+- ✔️ Updated old certificate causing failure when downloading online assets from old android devices
 
 ### v6.1.0
 #### 2026/12/05
