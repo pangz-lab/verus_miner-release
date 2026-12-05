@@ -9,6 +9,13 @@
 [![name](https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/android-icon.png)](https://pangz-lab.github.io/verusminer/)
 
 ## Release Notes
+
+### v6.1.0
+#### 2026/12/05
+- ✔️ Added support for VerusHash v2.3
+- ✔️ 1 new CPU-specific optimized miner build support 
+    - `oryon1`
+
 ### v6.0.0
 #### 2026/08/09
 - ✔️ 37 new CPU-specific optimized miner builds
