@@ -10,6 +10,15 @@
 
 ## Release Notes
 
+### v6.3.0
+#### 2026/12/12
+- ✔️ Update miner to enable the connection to the vipor mining pool
+- ✔️ Added solopool to the pool selection list
+- ✔️ Added 'App builds' feature for easy CPU build download
+- ✔️ Refinement of some UI components theme and menu
+- ✔️ Added APH in the reporting card in the Home screen
+- ✔️ Added share button so app can easily be shared
+
 ### v6.2.0
 #### 2026/12/05
 - ✔️ Added support for VerusHash v2.3
